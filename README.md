@@ -5,6 +5,11 @@ I am an Android developer in Frankfurt and work in Kotlin. Right now I am buildi
 - **[DoghiPlayer](https://github.com/MahmoudAlmasi/DoghiPlayer)** is a dedicated player for Telegram. It is my edition of the open source [TMPlayer](https://github.com/dracu-lah/TMPlayer).
 - **[SomiMusic](https://github.com/MahmoudAlmasi/SomiMusic)** is an Android music player with an AI studio for recommendations and sound tuning. It is based on the open source [BitChord](https://github.com/kushagrasinghx/BitChord).
 
+Android guides:
+
+- [10-band equalizer for ExoPlayer with DynamicsProcessing](https://mahmoudalmasi.github.io/guides/android-equalizer-dynamicsprocessing/)
+- [Reliable JSON from Gemini and Groq in a Kotlin app](https://mahmoudalmasi.github.io/guides/gemini-groq-json-kotlin/)
+
 My website: **[mahmoudalmasi.github.io](https://mahmoudalmasi.github.io/)** ([Deutsch](https://mahmoudalmasi.github.io/de/), [فارسی](https://mahmoudalmasi.github.io/fa/))
 
 <div dir="rtl">
