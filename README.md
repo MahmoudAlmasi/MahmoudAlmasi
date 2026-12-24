@@ -9,6 +9,8 @@ I am an Android developer in Frankfurt and work in Kotlin. For me it is more hob
 - **[SomiMusic](https://github.com/MahmoudAlmasi/SomiMusic)** is an Android music player with an AI studio I built for recommendations and sound tuning.
 - **[DoghiPlayer](https://github.com/MahmoudAlmasi/DoghiPlayer)** is a dedicated player for Telegram.
 
+**[Android equalizer builder](https://mahmoudalmasi.github.io/tools/dynamicsprocessing-equalizer/)**: move ten sliders, see and hear what Android's DynamicsProcessing really makes of them, and copy the Kotlin code.
+
 Android guides:
 
 - [10-band equalizer for ExoPlayer with DynamicsProcessing](https://mahmoudalmasi.github.io/guides/android-equalizer-dynamicsprocessing/)
