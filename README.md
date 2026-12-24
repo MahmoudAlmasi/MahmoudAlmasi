@@ -6,8 +6,8 @@
 
 I am an Android developer in Frankfurt and work in Kotlin. For me it is more hobby than income, and I take it seriously. Right now I am building two apps: a dedicated player for Telegram, and a music player that learns what you like.
 
-- **[DoghiPlayer](https://github.com/MahmoudAlmasi/DoghiPlayer)** is a dedicated player for Telegram. It is my edition of the open source [TMPlayer](https://github.com/dracu-lah/TMPlayer).
-- **[SomiMusic](https://github.com/MahmoudAlmasi/SomiMusic)** is an Android music player with an AI studio for recommendations and sound tuning. It is based on the open source [BitChord](https://github.com/kushagrasinghx/BitChord).
+- **[SomiMusic](https://github.com/MahmoudAlmasi/SomiMusic)** is an Android music player with an AI studio I built for recommendations and sound tuning.
+- **[DoghiPlayer](https://github.com/MahmoudAlmasi/DoghiPlayer)** is a dedicated player for Telegram.
 
 Android guides:
 
@@ -19,3 +19,5 @@ My website: **[mahmoudalmasi.github.io](https://mahmoudalmasi.github.io/)** ([De
 ## Mahmoud Almasi, Android-Entwickler in Frankfurt
 
 Ich arbeite mit Kotlin. Für mich ist das mehr Hobby als Einkommensquelle, aber ich nehme es ernst. Zurzeit entwickle ich DoghiPlayer, einen Player speziell für Telegram, und SomiMusic, einen Musikplayer.
+
+<sub>SomiMusic builds on [BitChord](https://github.com/kushagrasinghx/BitChord) and DoghiPlayer on [TMPlayer](https://github.com/dracu-lah/TMPlayer), both GPL-3.0.</sub>
