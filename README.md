@@ -2,7 +2,7 @@
 
 # Mahmoud Almasi
 
-**[Website](https://mahmoudalmasi.github.io/)** &nbsp;◆&nbsp; **[LinkedIn](https://www.linkedin.com/in/mahmoudalmasi/)** &nbsp;◆&nbsp; **[XING](https://www.xing.com/profile/Mahmoud_Almasi011407)** &nbsp;◆&nbsp; **[dev.to](https://dev.to/mahmoudalmasi)**
+**[Website](https://mahmoudalmasi.github.io/)** &nbsp;◆&nbsp; **[YouTube](https://www.youtube.com/channel/UCBLzfRK6zYfq1_Sr5umKY6g)** &nbsp;◆&nbsp; **[LinkedIn](https://www.linkedin.com/in/mahmoudalmasi/)** &nbsp;◆&nbsp; **[XING](https://www.xing.com/profile/Mahmoud_Almasi011407)** &nbsp;◆&nbsp; **[dev.to](https://dev.to/mahmoudalmasi)**
 
 I am an Android developer in Frankfurt and work in Kotlin. For me it is more hobby than income, and I take it seriously. Right now I am building two apps: a dedicated player for Telegram, and a music player that learns what you like.
 
